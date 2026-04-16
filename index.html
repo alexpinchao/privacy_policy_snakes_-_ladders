@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Snakes & Ladders</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/fontsource-roboto@4.0.0/index.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-light: #6366f1;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --border: #e2e8f0;
+      --shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #0f172a;
+        --surface-alt: #1e293b;
+        --text-primary: #f1f5f9;
+        --text-secondary: #cbd5e1;
+        --text-muted: #64748b;
+        --border: #334155;
+      }
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--surface-alt);
+      color: var(--text-primary);
+      line-height: 1.6;
+      min-height: 100vh;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      font-style: italic;
+    }
+
+    .lang-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .lang-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover { background: rgba(255,255,255,0.3); }
+    .lang-btn.active {
+      background: white;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px -2px rgba(0,0,0,0.15), 0 2px 4px -2px rgba(0,0,0,0.1);
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 1.25rem;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .section p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    .badge svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: var(--primary-light);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    .huawei-note {
+      background: linear-gradient(135deg, #fffbeb, #fef3c7);
+      border-left: 4px solid #f59e0b;
+      padding: 1rem;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      color: #92400e;
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.4rem; }
+      .section { padding: 1rem; }
+      main { margin: 1rem auto; }
+      .lang-toggle { top: 0.75rem; right: 0.75rem; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .section { animation: fadeInUp 0.4s ease-out; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="headerTitle">Privacy Policy</h1>
+    <p id="headerSub">Snakes & Ladders Game</p>
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button>
+    </div>
+  </header>
+
+  <main id="content"></main>
+
+  <footer id="footer"></footer>
+
+  <script>
+    const i18n = {
+      en: {
+        headerTitle: 'Privacy Policy',
+        headerSub: 'Snakes & Ladders Game',
+        date: 'Effective Date: April 17, 2026',
+        sections: [
+          {
+            id: 'no-login',
+            title: '1. No Account or Login Required',
+            text: 'Our App does not require you to create an account, register, or log in. You can play immediately upon installation without providing any personal information.'
+          },
+          {
+            id: 'data-collection',
+            title: '2. Data Collection & Usage',
+            text: 'We do not collect, transmit, or process any personal or identifiable information. All game-related data—including settings, statistics, achievements, and preferences—is stored exclusively on your device. The App does not access your contacts, camera, microphone, location, or external storage.',
+            badges: ['🔒 No Personal Data', '📱 Local Only', '🌐 No Internet Required']
+          },
+          {
+            id: 'local-storage',
+            title: '3. Local Storage',
+            text: 'All data is saved securely on your device using local storage mechanisms. No network permissions are requested. The App functions entirely offline and complies with minimal data collection standards.'
+          },
+          {
+            id: 'no-third-party',
+            title: '4. No Third-Party Sharing',
+            text: 'We do not share, sell, rent, or disclose any information to third parties, advertisers, or analytics providers. The App contains no third-party SDKs, tracking tools, or advertising networks. It is a purely local single-player game against an AI opponent.'
+          },
+          {
+            id: 'data-retention',
+            title: '5. Data Retention & Deletion',
+            text: 'Your local data is retained until you choose to clear it. You may delete all app data at any time by clearing the cache/storage in your device settings or by uninstalling the App.'
+          },
+          {
+            id: 'children',
+            title: '6. Children\'s Privacy',
+            text: 'The App is suitable for all ages. We do not knowingly collect any data from children, as no data collection or transmission occurs whatsoever.'
+          },
+          {
+            id: 'huawei-compliance',
+            title: '7. Compliance with Huawei AppGallery Policies',
+            text: 'This App fully complies with Huawei AppGallery requirements regarding user privacy and data security. It does not request unnecessary permissions, does not collect user data beyond essential local operation, and adheres to the Huawei Developer Privacy Guidelines. No background services, telemetry, or remote data transmission are implemented.'
+          },
+          {
+            id: 'changes',
+            title: '8. Changes to This Policy',
+            text: 'We may update this policy to reflect changes in the App or legal requirements. All updates will be published within the App and on official distribution channels. Continued use of the App after updates constitutes acceptance of the revised policy.'
+          },
+          {
+            id: 'contact',
+            title: 'Contact Us',
+            text: 'For questions regarding this privacy policy or the App, please contact us at: privacy@yourdomain.com'
+          }
+        ],
+        huaweiNote: 'This privacy policy is designed in accordance with Huawei AppGallery requirements (Reference: Huawei Developer Privacy Policy Guidelines).',
+        footer: '© 2026 Snakes & Ladders. All rights reserved. | '
+      },
+      es: {
+        headerTitle: 'Política de Privacidad',
+        headerSub: 'Juego de Serpientes y Escaleras',
+        date: 'Fecha de vigencia: 17 de abril de 2026',
+        sections: [
+          {
+            id: 'no-login',
+            title: '1. Sin necesidad de cuenta o inicio de sesión',
+            text: 'Nuestra Aplicación no requiere que crees una cuenta, te registres o inicies sesión. Puedes jugar inmediatamente después de la instalación sin proporcionar información personal alguna.'
+          },
+          {
+            id: 'data-collection',
+            title: '2. Recopilación y uso de datos',
+            text: 'No recopilamos, transmitimos ni procesamos información personal o identificable. Todos los datos relacionados con el juego—configuración, estadísticas, logros y preferencias—se almacenan exclusivamente en tu dispositivo. La Aplicación no accede a tus contactos, cámara, micrófono, ubicación ni almacenamiento externo.',
+            badges: ['🔒 Sin datos personales', '📱 Solo local', '🌐 Sin internet']
+          },
+          {
+            id: 'local-storage',
+            title: '3. Almacenamiento local',
+            text: 'Todos los datos se guardan de forma segura en tu dispositivo mediante mecanismos de almacenamiento local. No se solicitan permisos de red. La Aplicación funciona completamente sin conexión y cumple con los estándares de recopilación mínima de datos.'
+          },
+          {
+            id: 'no-third-party',
+            title: '4. Sin compartición con terceros',
+            text: 'No compartimos, vendemos, alquilamos ni divulgamos ninguna información a terceros, anunciantes o proveedores de análisis. La Aplicación no contiene SDK de terceros, herramientas de rastreo ni redes publicitarias. Es un juego local para un solo jugador contra una IA.'
+          },
+          {
+            id: 'data-retention',
+            title: '5. Retención y eliminación de datos',
+            text: 'Tus datos locales se conservan hasta que decidas eliminarlos. Puedes borrar todos los datos de la Aplicación en cualquier momento limpiando la caché/almacenamiento en la configuración de tu dispositivo o desinstalándola.'
+          },
+          {
+            id: 'children',
+            title: '6. Privacidad de menores',
+            text: 'La Aplicación es apta para todas las edades. No recopilamos datos de menores de manera intencionada, ya que no se realiza ninguna recopilación ni transmisión de datos.'
+          },
+          {
+            id: 'huawei-compliance',
+            title: '7. Cumplimiento con políticas de Huawei AppGallery',
+            text: 'Esta Aplicación cumple plenamente con los requisitos de Huawei AppGallery respecto a privacidad del usuario y seguridad de datos. No solicita permisos innecesarios, no recopila datos más allá de lo esencial para su funcionamiento local, y se adhiere a las Directrices de Privacidad para Desarrolladores de Huawei. No implementa servicios en segundo plano, telemetría ni transmisión remota de datos.'
+          },
+          {
+            id: 'changes',
+            title: '8. Cambios en esta política',
+            text: 'Podemos actualizar esta política para reflejar cambios en la Aplicación o en los requisitos legales. Todas las actualizaciones se publicarán dentro de la Aplicación y en los canales oficiales de distribución. El uso continuado de la Aplicación tras las actualizaciones constituye la aceptación de la política revisada.'
+          },
+          {
+            id: 'contact',
+            title: 'Contacto',
+            text: 'Para preguntas sobre esta política de privacidad o la Aplicación, contáctanos en: privacy@yourdomain.com'
+          }
+        ],
+        huaweiNote: 'Esta política de privacidad está diseñada de acuerdo con los requisitos de Huawei AppGallery (Referencia: Directrices de Política de Privacidad para Desarrolladores de Huawei).',
+        footer: '© 2026 Snakes & Ladders. Todos los derechos reservados. | '
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+      renderContent();
+    }
+
+    function renderContent() {
+      const t = i18n[currentLang];
+      document.getElementById('headerTitle').textContent = t.headerTitle;
+      document.getElementById('headerSub').textContent = t.headerSub;
+      document.querySelector('.huawei-note')?.remove();
+
+      let html = `<div class="badge" style="background: var(--primary); color: white; border: none; font-weight: 500; margin-bottom: 1rem;">${t.date}</div>`;
+      
+      t.sections.forEach((s, idx) => {
+        let badgesHtml = '';
+        if (s.badges) {
+          badgesHtml = s.badges.map(b => `<span class="badge">${b}</span>`).join(' ');
+        }
+        html += `
+          <div class="section" style="animation-delay: ${idx * 0.05}s">
+            <h2>${s.title}</h2>
+            <p>${s.text}</p>
+            ${badgesHtml}
+          </div>`;
+      });
+
+      html += `<div class="huawei-note">${t.huaweiNote}</div>`;
+      document.getElementById('content').innerHTML = html;
+      document.getElementById('footer').innerHTML = `${t.footer} <a href="mailto:privacy@yourdomain.com">privacy@yourdomain.com</a>`;
+    }
+
+    // Detect system language
+    const sysLang = navigator.language || navigator.userLanguage;
+    if (sysLang && sysLang.startsWith('es')) {
+      currentLang = 'es';
+    }
+    renderContent();
+  </script>
+</body>
+</html>
+
